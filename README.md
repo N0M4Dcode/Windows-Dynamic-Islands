@@ -2,7 +2,7 @@
 
 ### Less taskbar. More desktop.
 
-**Current version: 0.0.9.3.4**
+**Current version: 0.0.11.2
 
 Transform the traditional Windows taskbar into independently animated glass islands, designed to complement your desktop rather than dominate it.
 
